@@ -34,7 +34,7 @@ Set the `MainEndpoint` and `ApiEndpoint` environment variables to set the endpoi
   - Defaults to "127.0.0.1"
 - `-world`: World for server to load (`out string? worldPath`)
 - `-port`: Port for client to connect to (`out string? portStr`)
-  - Defaults to "24221"
+  - Defaults to "24221" (or "24220" for the creator)
 - `-id`: Player ID (`out string? testUserID`)
 - `-solo`: Solo path (`out string? soloPath`)
 - `-nplr`: No idea what this is (`out string? nPlrStr`)
