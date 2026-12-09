@@ -5,7 +5,7 @@
 using Godot;
 using Polytoria.Datamodel;
 using Polytoria.Datamodel.Resources;
-using Polytoria.Shared
+using Polytoria.Shared;
 
 namespace Polytoria.Client.UI;
 

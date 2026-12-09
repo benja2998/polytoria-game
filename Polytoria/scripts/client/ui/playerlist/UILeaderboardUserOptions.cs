@@ -4,7 +4,7 @@
 
 using Godot;
 using Polytoria.Datamodel;
-using Polytoria.Shared
+using Polytoria.Shared;
 
 namespace Polytoria.Client.UI.Playerlist;
 
