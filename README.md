@@ -15,6 +15,17 @@ Set the `MainEndpoint` and `ApiEndpoint` environment variables to set the endpoi
 ### Command line arguments
 
 - `-network`: Role in the network. Can be either client or server (`out string? networkMode`)
+  - Note: Every value of this argument that is not "server" is assumed to be client for some reason
+	```csharp
+	if (networkMode == "server")
+	{
+		isServer = true;
+	}
+	else
+	{
+		isClient = true;
+	}
+	```
 - `-entry`: Path entry (`out string? pathEntry`)
 - `-token`: Token (`out string? token`)
 - `-debug`: Debug address (`out string? debugAddress`)
