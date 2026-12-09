@@ -49,7 +49,7 @@ public sealed partial class UIMenuOverview : UIMenuViewBase
 	private void OnReport()
 	{
 		if (Menu.CoreUI.Root.IsLocalTest) return;
-		OS.ShellOpen("https://polytoria.com/report/place/" + Menu.CoreUI.Root.WorldID);
+		OS.ShellOpen(Globals.MainEndpoint.PathJoin("/report/place/" + Menu.CoreUI.Root.WorldID));
 	}
 
 	private void OnLeave()

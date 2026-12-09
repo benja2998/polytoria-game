@@ -453,7 +453,7 @@ public sealed partial class Menu : PanelContainer
 				new MenuButtonItem() {
 					Text = "Report a Bug",
 					Pressed = () => {
-						OS.ShellOpen("https://polytoria.com/forum/category/2");
+						OS.ShellOpen(Globals.MainEndpoint.PathJoin("/forum/category/2"));
 					}
 				},
 			]

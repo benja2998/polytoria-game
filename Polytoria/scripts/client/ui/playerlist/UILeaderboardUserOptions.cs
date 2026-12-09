@@ -57,7 +57,7 @@ public partial class UILeaderboardUserOptions : Control
 		if (Target == null) return;
 
 		// Open profile on Polytoria
-		OS.ShellOpen($"https://polytoria.com/u/{Target.TargetPlayer.Name}");
+		OS.ShellOpen(Globals.MainEndpoint.PathJoin($"/u/{Target.TargetPlayer.Name}"));
 
 		Disappear();
 	}
@@ -86,7 +86,7 @@ public partial class UILeaderboardUserOptions : Control
 		// TODO: Do add/remove friend options
 		/*
 		int myReq = _lastReq;
-		
+
 		ShowLoader(true);
 
 		// Fetch friendship status

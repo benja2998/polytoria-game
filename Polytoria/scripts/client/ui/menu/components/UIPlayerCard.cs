@@ -54,12 +54,12 @@ public partial class UIPlayerCard : Node
 
 	private void OnReport()
 	{
-		OS.ShellOpen("https://polytoria.com/report/user/" + TargetPlayer.UserID);
+		OS.ShellOpen(Globals.MainEndpoint.PathJoin("/report/user/" + TargetPlayer.UserID));
 	}
 
 	private void OnProfile()
 	{
-		OS.ShellOpen("https://polytoria.com/users/" + TargetPlayer.UserID);
+		OS.ShellOpen(Globals.MainEndpoint.PathJoin("/users/" + TargetPlayer.UserID));
 	}
 
 	public override void _ExitTree()
